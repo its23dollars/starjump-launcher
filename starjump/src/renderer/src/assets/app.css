@@ -1,0 +1,68 @@
+
+
+.logo{
+    /* Background */
+
+    background-image: linear-gradient(to right, #edabfd, #ff8c00);
+    
+    background-clip: text;
+
+    color: transparent;
+
+    display: inline-block;
+
+    /* Font */
+    
+    font-size: 100px;
+
+    text-shadow: 0 0 30px white;
+
+    /* Positioning */
+
+    position: relative;
+    margin: 0;
+
+    /* Other */
+
+    transition: 300ms;
+
+
+}
+.logo:hover{
+    text-shadow: 0 0 38px white;
+}
+.card{
+    background: rgba(0,0,0,0.3);
+
+    border-radius: 15px;
+    padding: 5px;
+
+    transition: box-shadow 300ms, background 300ms, text-shadow 100ms;
+    
+
+    text-align: center;
+
+    width: 300px;
+
+
+    backdrop-filter: blur(8px);
+
+    box-shadow: 0 0 3px;
+
+}
+.card:active{
+    background: rgba(0,0,0,0.4);
+
+    box-shadow: 0 0 10px;
+
+    text-shadow: 0 0 3px white;
+}
+
+.logo-app-seperator{
+    display: inline-block;
+    margin: 20px;
+}
+.card-container{
+    height: 80vh;
+    position: relative;
+}
